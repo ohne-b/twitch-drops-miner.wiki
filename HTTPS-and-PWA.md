@@ -1,4 +1,4 @@
-PWA support is in [PR #133](https://github.com/ohne-b/twitch-drops-miner/pull/133) and is not in a release yet.
+PWA support is available from source on `main`. It is not in a release yet.
 
 The web dashboard can run as an installed app with its own name and icon. It needs a
 trusted HTTPS connection, except on localhost, and stays online-only. Closing it does not
@@ -80,7 +80,7 @@ an IPv6 record, that address must work too.
 ## Enable HTTPS
 
 Save
-[`nginx.conf.example`](https://github.com/ohne-b/twitch-drops-miner/blob/feat/pwa-dashboard/nginx.conf.example)
+[`nginx.conf.example`](https://github.com/ohne-b/twitch-drops-miner/blob/main/nginx.conf.example)
 as `/etc/nginx/sites-available/drops-miner`, replacing the bootstrap file if you used it.
 Change every `drops.example.com` to your hostname, including the certificate paths.
 For a DNS-issued certificate, use the paths reported by Certbot.
